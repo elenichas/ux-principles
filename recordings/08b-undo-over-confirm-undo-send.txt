@@ -1,0 +1,5 @@
+Forgiveness: Undo over Confirm — Undo send
+
+Mistakes are often noticed right after pressing Send. A short undo window gives people a way back, without adding a confirmation step to every message.
+
+In this video, a message with the wrong name ("Jonah" instead of "Jonas") is typed and sent in the Before chat; it is delivered immediately and can't be taken back. In the After chat, the same message is sent, "Undo" is clicked during the short undo window, the corrected message is typed and sent, and it is delivered once the window runs out.

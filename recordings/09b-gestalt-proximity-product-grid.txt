@@ -1,0 +1,5 @@
+Gestalt: Proximity — Product grid
+
+In a product grid, the name, price and button of each product should be closer to their own image than to the neighbouring product. When spacing is even, people cannot tell which button belongs to which product.
+
+In this video, "Reveal groups" is turned on: in the Before grid, each button reads as part of the product below it, while in the After grid each product forms its own card. With the outline off, the cursor hesitates over which button belongs to the Wool beanie in the Before grid, then the beanie is added to the cart on both screens.

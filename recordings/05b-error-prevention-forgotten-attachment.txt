@@ -1,0 +1,5 @@
+Error Prevention — Forgotten attachment
+
+Good interfaces catch likely mistakes at the moment they happen. If an email says "attached" but has no file, a gentle check at Send time prevents an embarrassing follow-up.
+
+In this video, the same email saying the report is attached is typed on both screens. The Before email is sent without a file, and the reply comes back: "I think you forgot to attach the report?". In the After screen, clicking "Send" shows "Did you mean to attach a file?"; "Attach file" is clicked, the email is sent with the report, and the reply says "Got it, thanks!".

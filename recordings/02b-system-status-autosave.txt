@@ -1,0 +1,5 @@
+Visibility of System Status — Autosave
+
+An editor that saves automatically should still say so. A small status that shows "Saving…", "Saved" or "Offline · saved on this device" gives people confidence that their work is safe, especially when the connection drops.
+
+In this video, a new line is typed into the Before document and the cursor looks for a save status that isn't there. The same line is typed into the After document, which shows "Saving…" and then "Saved". "Go offline" is then turned on, another line is typed and the After editor shows "Offline · saved on this device"; when the switch is turned off again it syncs and returns to "Saved".

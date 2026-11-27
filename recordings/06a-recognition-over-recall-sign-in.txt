@@ -1,0 +1,5 @@
+Recognition over Recall — Sign in
+
+People recognise things more easily than they remember them. Showing information people have used before, such as the accounts they have signed in with, removes the need to recall exact details from memory.
+
+In this video, the Before form is filled in from memory: two guessed email addresses fail with "No account found for this email" before the third one works. In the After screen, the right account is simply recognised and picked from the list, the password is entered, and sign-in succeeds.

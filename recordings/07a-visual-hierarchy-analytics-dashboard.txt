@@ -1,0 +1,5 @@
+Visual Hierarchy — Analytics dashboard
+
+Visual hierarchy uses size, weight, contrast and position to show what matters most. When everything has the same visual weight, nothing stands out, and people have to read every item to find the key number.
+
+In this video, the "Squint test" is turned on to blur both screens: the Before dashboard turns into an even grey blur, while the After dashboard still shows its main number clearly. With the test off, the same task is done on both: find revenue and export. In the Before screen the cursor searches through the equal boxes and buttons; in the After screen it goes straight to the revenue figure and finds Export in the actions menu.

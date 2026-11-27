@@ -1,0 +1,5 @@
+Fitts's Law — Mobile navigation
+
+Navigation that people use all the time should be easy to reach. A hamburger menu in the top corner is far from the thumb and needs two taps for every move, while a bottom tab bar keeps every main section one large, close tap away.
+
+In this video, "Show thumb zone" is turned on first, and the same task is done on both phones: open Orders, then search for "beanie". In the Before screen, the menu in the top corner has to be opened for each move. In the After screen, Orders and Search are each one tap away on the bottom tab bar.

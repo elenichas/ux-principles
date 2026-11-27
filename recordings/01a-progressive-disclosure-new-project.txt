@@ -1,0 +1,5 @@
+Progressive Disclosure — New project
+
+Progressive disclosure means showing only the options most people need right now, and revealing advanced settings only when someone asks for them. This reduces cognitive load, keeps the primary action visible, and still gives experts access to everything.
+
+In this video, the same project is set up on both screens: a name is typed, Next.js and Public are chosen. The Before form is then scrolled all the way through its 16 fields before "Create project" is clicked. In the After form, "Advanced settings" is opened to reveal the 13 optional fields grouped inside it; the region is changed, the section is closed again and "Create project" is clicked.

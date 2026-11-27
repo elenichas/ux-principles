@@ -1,0 +1,5 @@
+Hick's Law — Pricing plans
+
+Hick's law says that the time it takes to make a decision grows with the number and complexity of the choices. Offering a short, clearly different set of options helps people decide faster, while the full list stays one click away for those who want it.
+
+In this video, the Before page is browsed through seven similar plans, picking Basic, then Team, then Plus, before "Continue with Plus" is clicked. In the After page, only three distinct plans are shown, so "Plus" is picked straight away and confirmed.
