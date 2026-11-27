@@ -7,6 +7,7 @@ import { ShortcutsPanel } from "@/chrome/ShortcutsPanel"
 import { Sidebar } from "@/chrome/Sidebar"
 import { Toolbar, TopBar } from "@/chrome/Toolbar"
 import { useTheme } from "@/chrome/theme"
+import { RecordView } from "@/record/RecordView"
 
 function Workspace() {
   const [theme, setTheme] = useTheme()
@@ -28,7 +29,10 @@ function Workspace() {
   )
 }
 
+const recordId = new URLSearchParams(window.location.search).get("record")
+
 export default function App() {
+  if (recordId) return <RecordView id={recordId} />
   return (
     <CanvasProvider>
       <TooltipProvider delayDuration={400}>

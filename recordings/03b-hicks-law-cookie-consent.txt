@@ -1,0 +1,5 @@
+Hick's Law — Cookie consent
+
+A consent banner with many competing buttons slows people down and makes them unsure what each one does. Fewer, clearer choices, with details available on request, make the decision quick and confident.
+
+In this video, the cursor wanders across the eight buttons of the Before banner, hesitating between similar choices, before "Accept analytics" is clicked. In the After banner there are only three choices: "Customize" is opened, the Analytics switch is turned on, and "Save choices" is clicked.

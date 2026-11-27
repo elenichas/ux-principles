@@ -7,17 +7,22 @@ import { Screen } from "./Screen"
 type Props = {
   frame: FrameInfo
   active: boolean
+  /** Render on its own (recording mode): no canvas position, no frame name. */
+  standalone?: boolean
 }
 
-export function Frame({ frame, active }: Props) {
+export function Frame({ frame, active, standalone }: Props) {
   const { principle, example, index, rect: r } = frame
   const num = String(frame.pIndex + 1).padStart(2, "0")
   const { Before, After, Controls } = example
 
   return (
-    <div className="absolute" style={{ left: r.x, top: r.y, width: FRAME_W, height: FRAME_H }}>
+    <div
+      className={standalone ? "relative" : "absolute"}
+      style={standalone ? { width: FRAME_W, height: FRAME_H } : { left: r.x, top: r.y, width: FRAME_W, height: FRAME_H }}
+    >
       {/* Figma-style frame name: constant on-screen size, click to zoom to the frame. */}
-      <div className="absolute bottom-full left-0 pb-2" style={{ "--frame-w": `${FRAME_W}px` } as React.CSSProperties}>
+      {!standalone && (<div className="absolute bottom-full left-0 pb-2" style={{ "--frame-w": `${FRAME_W}px` } as React.CSSProperties}>
         <button
           type="button"
           data-frame-label={index}
@@ -31,7 +36,7 @@ export function Frame({ frame, active }: Props) {
             {principle.title} <span className="opacity-50">/ {example.name}</span>
           </span>
         </button>
-      </div>
+      </div>)}
 
       <PairProvider active={active}>
         <section
@@ -66,7 +71,7 @@ export function Frame({ frame, active }: Props) {
 function Side({ kind, extra, children }: { kind: "before" | "after"; extra?: React.ReactNode; children: React.ReactNode }) {
   const before = kind === "before"
   return (
-    <div className="flex min-w-0 flex-1 flex-col">
+    <div data-side={kind} className="flex min-w-0 flex-1 flex-col">
       <div className="mb-2.5 flex h-7 items-center gap-2">
         <span
           className={cn(

@@ -1,0 +1,5 @@
+Gestalt: Proximity — Settings form
+
+The law of proximity says that items placed close together are seen as a group. Spacing a form so that related fields sit together and separate groups have clear gaps makes its structure understandable without extra boxes or lines.
+
+In this video, "Reveal groups" is turned on to show how each form is perceived: the evenly spaced Before form reads as one long list, while the After form splits into clear sections. With the outline off, the same edit is made on both forms: the email is changed, "Weekly digest" is turned on, and "Save changes" is clicked.

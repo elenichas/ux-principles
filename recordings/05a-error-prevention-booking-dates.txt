@@ -1,0 +1,5 @@
+Error Prevention — Booking dates
+
+It is better to prevent errors than to report them after the fact. Constraining input so that invalid values cannot be entered, for example with a date picker that blocks past dates and impossible ranges, saves people from trial and error.
+
+In this video, "Book now" is clicked in the Before form and fails because check-out is before check-in; a new check-out date is typed and fails again on its format, and only the third try is confirmed. In the After screen, a past date is tried and can't be selected, then check-in and check-out are picked in the calendar, the guest stepper stops at the maximum of 4, and "Book 3 nights" is confirmed.

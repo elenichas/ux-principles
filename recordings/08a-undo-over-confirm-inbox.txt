@@ -1,0 +1,5 @@
+Forgiveness: Undo over Confirm — Inbox
+
+Asking "Are you sure?" before every action slows people down, and they quickly learn to click through the dialog without reading it. For actions that can be reversed, it is faster and safer to act at once and offer Undo.
+
+In this video, three notification emails are deleted in the Before inbox, and each one needs its own confirmation dialog. In the After inbox, the same three emails are deleted with three quick clicks, and "Undo" in the notification brings them all back.

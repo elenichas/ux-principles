@@ -1,0 +1,5 @@
+Visual Hierarchy — Checkout page
+
+On a checkout page, the total and the button to place the order should be the most visible elements. Clear hierarchy guides people straight to the next step instead of making them search a page where everything looks equally important.
+
+In this video, the "Squint test" is turned on: in the blurred Before page nothing stands out, while in the After page the total and the order button are still clear. With the test off, the cursor searches the Before page row by row for the total and across four equal buttons for "Place order"; in the After page it goes straight to the total and the main button.

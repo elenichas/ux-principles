@@ -1,0 +1,5 @@
+Progressive Disclosure — Print dialog
+
+A print dialog is a classic case for progressive disclosure: almost everyone only picks a printer, the pages and the number of copies, while paper, margins, scaling and duplex settings are rarely needed. Hiding those behind "More settings" keeps the common task quick without removing any power.
+
+In this video, the Before dialog is scrolled through every print setting at once before pages 1-3 and 2 copies are set and "Print" is clicked. In the After dialog, the same pages and copies are set in the four essential fields, "More settings" is opened to turn on double-sided printing, and "Print" is clicked.

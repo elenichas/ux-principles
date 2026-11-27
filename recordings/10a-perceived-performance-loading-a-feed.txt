@@ -1,0 +1,5 @@
+Perceived Performance — Loading a feed
+
+How fast an interface feels matters as much as how fast it really is. Showing the layout straight away with skeleton placeholders, and reserving space for images, makes loading feel quicker and stops content from jumping around.
+
+In this video, "Replay both" is clicked and the Before feed is watched: a blank spinner, then posts and images that appear and push the content down. "Replay both" is clicked again and the After feed is watched: skeletons appear instantly in the final layout and are replaced by content in place, with nothing moving.

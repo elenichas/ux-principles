@@ -1,0 +1,5 @@
+Fitts's Law — Checkout button
+
+Fitts's law says that the time needed to hit a target depends on its size and its distance. On a phone, the primary action should be large and placed within easy reach of the thumb, and destructive actions should not sit right next to it.
+
+In this video, "Show thumb zone" is turned on first to show the comfortable reach area. In the Before screen, the cursor aims for the tiny "Pay" link at the top but hits "Cancel" next to it, the checkout is cancelled, "Back to checkout" is clicked and then "Pay" succeeds. In the After screen, the large "Pay $48.00" button at the bottom, inside the thumb zone, is tapped once and the payment goes through.

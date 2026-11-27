@@ -1,0 +1,5 @@
+Recognition over Recall — Search suggestions
+
+Search works better when people can recognise what they want instead of having to spell it exactly. Recent searches, recently viewed items and live suggestions turn typing from memory into choosing from a list.
+
+In this video, a misspelled query is typed into the Before search and returns no results, so it has to be typed again correctly. In the After screen, recent searches and recently viewed products are shown as soon as the field is clicked; the same misspelled query still brings up suggestions, and "Wireless headphones" is picked from the list.

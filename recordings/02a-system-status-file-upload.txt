@@ -1,0 +1,5 @@
+Visibility of System Status — File upload
+
+The system should always tell people what is going on, with timely feedback. When an action gives no visible response, people assume it failed and try again, which creates duplicates and frustration.
+
+In this video, "Upload" is clicked in the Before screen and nothing visible happens, so it is clicked again twice; a few seconds later the report appears twice and the next file has been uploaded by accident. In the After screen, each upload immediately shows a progress bar with the amount sent and the time left, the button can't be pressed twice, and each file is confirmed in the list.

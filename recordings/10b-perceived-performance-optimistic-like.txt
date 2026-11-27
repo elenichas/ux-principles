@@ -1,0 +1,5 @@
+Perceived Performance — Optimistic like
+
+An optimistic interface updates straight away for actions that almost always succeed, and quietly sends the request in the background. If the request fails, it rolls back and explains, so the interface feels instant without hiding errors.
+
+In this video, a post is liked on both screens: the Before like waits on a spinner before the heart fills, while the After heart fills instantly. "Flaky network" is then turned on and a second post is liked: the Before screen spins and then shows an error, while the After screen fills the heart instantly, then rolls it back with the message "Couldn't like post. Try again.".
